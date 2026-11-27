@@ -43,24 +43,7 @@ I'm independently developing the product, covering software architecture, full-s
 
 [**Live Website**](https://stockbridge.com.br) | [**Engineering Case Study**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase)
 
-**Technical highlights:**
-
-- Full-stack development with Next.js, React, and TypeScript.
-- Multi-tenant architecture.
-- Marketplace integration through REST APIs and OAuth 2.0.
-- PostgreSQL database with Prisma ORM.
-- Containerized infrastructure using Docker and Docker Compose.
-- Automated deployment with GitHub Actions.
-- Linux VPS deployment with Caddy as a reverse proxy.
-- Automated testing with Vitest.
-
-**Stack:** Next.js · React · TypeScript · PostgreSQL · Prisma · Docker · GitHub Actions
-
-**Status:** MVP under active development.
-
-[Visit StockBridge](https://stockbridge.com.br)
-
-*The source code is private due to the commercial nature of the project.*
+*The source code is private due to the commercial nature of the project. The public showcase provides architecture diagrams, product screenshots, technical documentation, and engineering decisions.*
 
 ## Professional Experience
 
