@@ -43,11 +43,6 @@ I'm independently developing the product, covering software architecture, full-s
 
 [**Live Website**](https://stockbridge.com.br) | [**Engineering Case Study**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase)
 
-*The source code is private due to the commercial nature of the project. The public showcase provides architecture diagrams, product screenshots, technical documentation, and engineering decisions.*
-
-
-The project combines software development, business requirements, infrastructure management, and product development.
-
 **Technical highlights:**
 
 - Full-stack development with Next.js, React, and TypeScript.
