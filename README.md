@@ -24,7 +24,27 @@ I'm particularly interested in backend development, software architecture, syste
 
 ## Featured Project — StockBridge
 
-[**StockBridge**](https://stockbridge.com.br) is a SaaS platform I'm independently developing to simplify inventory management and marketplace integration, initially focused on Mercado Livre.
+[**StockBridge**](https://stockbridge.com.br) is a multi-tenant SaaS platform for inventory management, order processing, and marketplace integration, initially focused on Mercado Livre.
+
+I'm independently developing the product, covering software architecture, full-stack development, database design, external integrations, and deployment infrastructure.
+
+### Engineering Highlights
+
+- Multi-tenant architecture and tenant-scoped data access.
+- REST API integrations and OAuth 2.0 authentication.
+- Webhook idempotency and concurrent event processing.
+- Transactional inventory updates and rollback mechanisms.
+- Automated unit, integration, and component tests.
+- Containerized infrastructure and automated CI/CD.
+
+**Technology Stack:** Next.js · React · TypeScript · Node.js · PostgreSQL · Prisma · Docker · GitHub Actions · Vitest
+
+**Status:** MVP under active development.
+
+[**Live Website**](https://stockbridge.com.br) | [**Engineering Case Study**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase)
+
+*The source code is private due to the commercial nature of the project. The public showcase provides architecture diagrams, product screenshots, technical documentation, and engineering decisions.*
+
 
 The project combines software development, business requirements, infrastructure management, and product development.
 
@@ -63,8 +83,10 @@ Throughout my career, I've worked with:
 
 | Project | Description | Stack |
 |---|---|---|
+| [StockBridge Showcase](https://github.com/ViniciusLimaAugusto/stockbridge-showcase) | Engineering case study of a multi-tenant SaaS, covering architecture, marketplace integrations, webhook reliability, and CI/CD. | TypeScript, Next.js, PostgreSQL, Docker |
 | [TaskFinanceAPI](https://github.com/ViniciusLimaAugusto/TaskFinanceAPI) | REST API for user and task management. | C#, ASP.NET Core, SQL Server |
 | [Visitor Management API](https://github.com/ViniciusLimaAugusto/Desafio-Controle-Visitantes-Condominio) | REST API for managing visitor access in residential condominiums. | Python, FastAPI, SQLAlchemy, SQLite |
+
 
 ## Currently Focused On
 
