@@ -22,6 +22,26 @@ I'm particularly interested in backend development, software architecture, syste
 | Software Engineering | REST APIs, OAuth 2.0, Multi-tenancy, Automated Testing, System Integration |
 | Version Control | Git, GitHub |
 
+## Featured Study Project — Order Management System (OMS)
+
+[**Order Management System (OMS)**](https://github.com/ViniciusLimaAugusto/OrderManagement) is an educational backend project built with C# and .NET 10 to deepen my skills in domain modeling, software architecture, and automated testing.
+
+The system models products, customers, inventory, and order processing, with a strong emphasis on business rules and incremental development.
+
+### Engineering Highlights
+
+- Encapsulated domain entities and business rule validation.
+- Order items that preserve historical product names and unit prices.
+- Inventory validation, monetary calculations, and exception safety.
+- Automated unit tests with xUnit covering business rules and edge cases.
+- Progressive adoption of Clean Architecture, with documented learning milestones and technical decisions.
+
+**Technology Stack:** C# · .NET 10 · xUnit
+
+**Status:** Active development — domain layer and unit tests. ASP.NET Core Web API, Entity Framework Core, PostgreSQL, and integration tests are planned for later stages.
+
+[**Source Code and Documentation**](https://github.com/ViniciusLimaAugusto/OrderManagement)
+
 ## Featured Project — StockBridge
 
 [**StockBridge**](https://stockbridge.com.br) is a multi-tenant SaaS platform for inventory management, order processing, and marketplace integration, initially focused on Mercado Livre.
@@ -61,6 +81,7 @@ Throughout my career, I've worked with:
 
 | Project | Description | Stack |
 |---|---|---|
+| [Order Management System](https://github.com/ViniciusLimaAugusto/OrderManagement) | Educational backend project focused on domain modeling, business rules, Clean Architecture principles, and unit testing. | C#, .NET 10, xUnit |
 | [StockBridge Showcase](https://github.com/ViniciusLimaAugusto/stockbridge-showcase) | Engineering case study of a multi-tenant SaaS, covering architecture, marketplace integrations, webhook reliability, and CI/CD. | TypeScript, Next.js, PostgreSQL, Docker |
 | [TaskFinanceAPI](https://github.com/ViniciusLimaAugusto/TaskFinanceAPI) | REST API for user and task management. | C#, ASP.NET Core, SQL Server |
 | [Visitor Management API](https://github.com/ViniciusLimaAugusto/Desafio-Controle-Visitantes-Condominio) | REST API for managing visitor access in residential condominiums. | Python, FastAPI, SQLAlchemy, SQLite |
@@ -72,6 +93,7 @@ Throughout my career, I've worked with:
 - Software architecture and design patterns.
 - Reliable marketplace integrations.
 - Automated testing and software quality.
+- Deepening C#/.NET skills through the Order Management System.
 - Building and evolving StockBridge.
 
 ## Connect with Me
