@@ -44,9 +44,9 @@ The system models products, customers, inventory, and order processing, with a s
 
 ## Featured Project — StockBridge
 
-[**StockBridge**](https://stockbridge.com.br) is a multi-tenant SaaS platform for inventory management, order processing, and marketplace integration, initially focused on Mercado Livre.
+[**StockBridge**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase) is a multi-tenant SaaS platform for inventory management, order processing, and marketplace integration, initially focused on Mercado Livre.
 
-I'm independently developing the product, covering software architecture, full-stack development, database design, external integrations, and deployment infrastructure.
+I independently developed the MVP, covering software architecture, full-stack development, database design, external integrations, and deployment infrastructure.
 
 ### Engineering Highlights
 
@@ -59,9 +59,9 @@ I'm independently developing the product, covering software architecture, full-s
 
 **Technology Stack:** Next.js · React · TypeScript · Node.js · PostgreSQL · Prisma · Docker · GitHub Actions · Vitest
 
-**Status:** MVP under active development.
+**Status:** MVP development paused. The engineering case study, architecture, and screenshots remain available.
 
-[**Live Website**](https://stockbridge.com.br) | [**Engineering Case Study**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase)
+[**Engineering Case Study**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase) | [**Webhook Reliability**](https://github.com/ViniciusLimaAugusto/stockbridge-showcase/blob/main/docs/webhook-reliability.md)
 
 *The source code is private due to the commercial nature of the project. The public showcase provides architecture diagrams, product screenshots, technical documentation, and engineering decisions.*
 
@@ -94,10 +94,9 @@ Throughout my career, I've worked with:
 - Reliable marketplace integrations.
 - Automated testing and software quality.
 - Deepening C#/.NET skills through the Order Management System.
-- Building and evolving StockBridge.
 
 ## Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/vinicius-augusto-de-jesus)
-- [StockBridge](https://stockbridge.com.br)
+- [StockBridge Showcase](https://github.com/ViniciusLimaAugusto/stockbridge-showcase)
 - Location: Campinas, São Paulo, Brazil
